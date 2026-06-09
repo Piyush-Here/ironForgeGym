@@ -1,0 +1,26 @@
+.ticker {
+  background: var(--green);
+  padding: 0.65rem 0;
+  overflow: hidden;
+}
+
+.tickerTrack {
+  display: flex;
+  gap: 2rem;
+  animation: tick 18s linear infinite;
+  white-space: nowrap;
+}
+
+.tickerTrack span {
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--black);
+}
+
+@keyframes tick {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}

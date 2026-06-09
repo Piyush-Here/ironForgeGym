@@ -1,0 +1,19 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; padding: 0; color: var(--white); }
+
+:root {
+  --green:     #00FF7F;
+  --green-dim: #00CC65;
+  --black:     #0A0A0A;
+  --dark:      #111111;
+  --mid:       #1C1C1C;
+  --grey:      #888888;
+  --white:     #F5F5F5;
+
+  --font-display:    'Bebas Neue', sans-serif;
+  --font-body:       'Barlow', sans-serif;
+  --font-condensed:  'Barlow Condensed', sans-serif;
+
+  --transition-fast: 0.2s ease;
+  --transition-med:  0.3s ease;
+}

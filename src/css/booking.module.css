@@ -1,0 +1,85 @@
+.booking { background: var(--mid); padding: 80px 5%; }
+
+.bookingInner { max-width: 700px; margin: auto; }
+
+.bookingInner h2 {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  letter-spacing: 0.05em;
+  text-align: center;
+  margin-bottom: 0.3rem;
+  color: var(--white);
+}
+
+.bookingInner > p { text-align: center; color: var(--grey); margin-bottom: 3rem; }
+
+.bkGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.fg { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.full { grid-column: 1 / -1; }
+
+.fg label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+
+.fg input,
+.fg select,
+.fg textarea {
+  background: #0F0F0F;
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  color: var(--white);
+  padding: 0.85rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+  transition: var(--transition-fast);
+}
+
+.fg input:focus,
+.fg select:focus,
+.fg textarea:focus { border-color: var(--green); }
+
+.fg select option { background: #0F0F0F; }
+
+.fg textarea { resize: vertical; min-height: 90px; }
+
+.bkSubmit {
+  grid-column: 1 / -1;
+  background: var(--green);
+  color: var(--black);
+  border: none;
+  padding: 1rem;
+  font-family: var(--font-condensed);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  margin-top: 0.5rem;
+}
+
+.bkSubmit:hover { background: #00E870; }
+
+.bkSuccess {
+  grid-column: 1 / -1;
+  background: rgba(0, 255, 127, 0.1);
+  border: 1.5px solid var(--green);
+  color: var(--green);
+  padding: 1rem;
+  text-align: center;
+  font-weight: 700;
+  font-family: var(--font-condensed);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) { .bkGrid { grid-template-columns: 1fr; } }

@@ -1,0 +1,99 @@
+.membership { padding: 80px 5%; max-width: 1200px; margin: auto; }
+
+.secTag {
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 0.5rem;
+}
+
+.membership h2 {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 3rem;
+}
+
+.memGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.memCard {
+  background: var(--dark);
+  padding: 2.5rem 2rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.hot {
+  background: #111D14;
+  border-top: 3px solid var(--green);
+}
+
+.memLabel {
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 0.5rem;
+}
+
+.memPrice {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 0.2rem;
+}
+
+.memPrice small { font-size: 1.5rem; color: var(--grey); }
+
+.hot .memPrice { color: var(--green); }
+
+.memDesc { color: var(--grey); font-size: 0.85rem; margin-bottom: 1.5rem; }
+
+.memList { list-style: none; margin-bottom: 2rem; }
+
+.memList li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: rgba(245, 245, 245, 0.7);
+  font-size: 0.88rem;
+}
+
+.memList li::before { content: '→  '; color: var(--green); font-weight: 700; }
+
+.memBtn {
+  width: 100%;
+  background: transparent;
+  color: var(--white);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  padding: 0.85rem;
+  font-family: var(--font-condensed);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.hot .memBtn {
+  background: var(--green);
+  color: var(--black);
+  border-color: var(--green);
+}
+
+.memBtn:hover { border-color: var(--green); color: var(--green); }
+.hot .memBtn:hover { background: #00E870; }
+
+@media (max-width: 768px) { .memGrid { grid-template-columns: 1fr; } }

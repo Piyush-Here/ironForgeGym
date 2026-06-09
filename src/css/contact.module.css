@@ -1,0 +1,56 @@
+.contact {
+  padding: 80px 5%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.secTag {
+  font-family: var(--font-condensed);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 0.3rem;
+}
+
+.contact h2 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.cLine {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  margin-bottom: 0.9rem;
+  font-size: 0.92rem;
+}
+
+.cArrow { color: var(--green); font-weight: 700; font-size: 1rem; }
+
+.mapBox {
+  background: #1C1C1C;
+  border: 1px solid rgba(0, 255, 127, 0.1);
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--grey);
+  font-size: 0.9rem;
+}
+
+.footer {
+  background: #060606;
+  color: rgba(245, 245, 245, 0.25);
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.83rem;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) { .contact { grid-template-columns: 1fr; } }
